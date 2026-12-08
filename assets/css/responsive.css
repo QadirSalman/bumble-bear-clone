@@ -1,0 +1,186 @@
+@media (max-width: 768px) {
+    .hero-banner .container, .professional-banner .container, .books-banner .container, .playground-banner .container, .services-banner .container, .book-edit-banner .container, .honey-bee-banner .container {
+        /* margin: 20px 10px; */
+        padding: 20px;
+        overflow-x: hidden;
+    }
+
+    .books-banner h1, .services-banner .services-text-wrap h1, .book-edit-banner .book-edit-text-wrap h1, .best-selling-banner .best-selling-text-wrap h1, .faq-banner .faq-text-wrap h1, .contact-banner .contact-text-wrap h1, .honey-bee-banner .honey-bee-text-wrap h1, .testimonials-banner .testimonials-text-wrap h1, .playground-banner .playground-text-wrap h1 {
+        font-size: 29px;
+        line-height: 25px;
+        width: 100%;
+    }
+
+    .books-banner p, .services-banner .services-text-wrap p, .book-edit-banner .book-edit-text-wrap p, .best-selling-banner .best-selling-text-wrap p, .faq-banner .faq-text-wrap p {
+        font-size: 14px;
+        font-weight: 500;
+        margin-top: 20px;
+        width: 100%;
+    }
+    .services-banner .services-box-wrapper .service-box-wrap {
+            flex: 0 0 100%;
+    }
+    .books-banner .books-wrapper .book-wrap {
+        flex: 0 0 31%;
+        margin-top: 20px;
+    }
+    .playground-slide {
+        height: 370px;
+    }
+    .playground-slide img {
+        width: 185px;
+    }
+    .book-edit-banner .book-edit-hog, .book-edit-banner .book-edit-fox {
+        display: none;
+    }
+    .best-selling-banner .best-selling-wrapper {
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+    .best-selling-banner .best-selling-wrapper h3 {
+        font-size: 20px;
+    }
+    .testimonials-banner {
+        padding: 40px 10px 0px 10px;
+    }
+    .testimonials-wrap-right {
+        flex: 0 0 33%;
+    }
+    .testimonials-wrap {
+        padding: 20px;
+    }
+    .testimonials-wrap-left .user h5 {
+        font-size: 15px;
+    }
+    .testimonials-wrap {
+        margin-bottom: 25px;
+    }
+    .testimonials-banner .review {
+        padding-top: 31px;
+    }
+
+    .contact-banner .contact-form .contact-owl {
+        display: none;
+    }
+
+    .footer-section {
+        padding: 30px 0px;
+    }
+
+    .footer-ul-items li {
+        font-size: 14px;
+        line-height: 25px;
+    }
+
+    .footer-section .sec-2 p {
+        font-size: 14px;
+    }
+
+    .footer-section .footer-teddy {
+        display: none;
+    }
+
+    .copyright-section p, .copyright-p {
+        text-align: center;
+    }
+    .copyright-section a:hover {
+        color: #F5A811;
+    }
+    .footer-section h2 {
+        padding-top: 30px;
+    }
+    .contact-info-text ul {
+        padding-left: 0px;
+        padding: 10px;
+    }
+    .contact-info-text-wrapper {
+        margin-top: 20px;
+    }
+    .honey-bee-wrap.wrap-one, .honey-bee-wrap.wrap-two, .honey-bee-wrap.wrap-three,.honey-bee-wrap.wrap-four, .honey-bee-wrap.wrap-five {
+        margin: 0px;
+    }
+    .honey-bee-wrap {
+        width: 100%;
+        padding: 60px 50px;
+    }
+    .honey-bee-wrapper-one::before,.honey-bee-wrapper-two::before,.honey-bee-wrapper-three::before,.honey-bee-wrapper-four::before,.honey-bee-wrapper-five::before,.bee-img {
+        display: none;
+    }
+    .hero-banner .hero-text h1, .professional-banner .professional-text h1 {
+        font-size: 22px;
+        line-height: 28px;
+    }
+    .hero-banner .hero-text ul li {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 10px;
+    }
+    .hero-banner .hero-form {
+        margin-top: 30px;
+    }
+    .hero-banner .hero-bear {
+        display: none;
+    }
+    .hero-banner .container{
+        padding-bottom: 60px !important;
+    }
+    .professional-banner {
+        margin-top: 50px;
+    }
+    .professional-bear,.professional-rat{
+        display: none;
+    }
+    .professional-banner .section2 {
+        padding: 25px 0px;
+    }
+
+    .professional-banner .professional-counters .counter span {
+        font-size: 30px;
+    }
+
+    .section2 .professional-text {
+        margin-top: 30px;
+        padding-bottom: 30px;
+    }
+    .professional-banner .professional-img {
+        margin-top: 30px;
+    }
+    .professional-banner .section2{
+        padding: 0px;
+    }
+    .professional-banner .professional-counters .counter p {
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    .professional-banner .professional-counters .counter span {
+        /* margin-bottom: 20px; */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+        .professional-banner .professional-counters .counter span img{
+        display: block;
+    }
+
+    .professional-hive {
+        gap: 8px;
+    }
+
+    .hero-banner .hero-buttons, .professional-banner .professional-buttons {
+    justify-content: center;
+}
+    .best-selling-banner {
+        padding: 20px 0px 0px 0px;
+    }
+section{
+    padding: 0px 10px;
+}
+
+.honey-bee-banner .container {
+    margin-top: 0px;
+}
+}
